@@ -1,0 +1,8 @@
+openai
+SpeechRecognition
+pyttsx3
+pyaudio
+vosk
+pyautogui
+python-dotenv
+psutil
